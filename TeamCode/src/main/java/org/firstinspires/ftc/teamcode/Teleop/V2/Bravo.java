@@ -70,8 +70,8 @@ public class Bravo extends LinearOpMode {
     public static double SPIN_UP_TIMEOUT_MS = 2000;   // shoot anyway if the wheels never read "at speed"
 
     // Drop gate positions (these servos are configured as CRServo, so power = position)
-    public static double DROP_CLOSED = 0.35;          // holds the balls in the chamber
-    public static double DROP_OPEN = -0.95;           // balls drop into the sorter. Swap the two if reversed.
+    public static double DROP_CLOSED = 0.475;          // holds the balls in the chamber
+    public static double DROP_OPEN = -0.825;           // balls drop into the sorter. Swap the two if reversed.
 
     // Drop gate timing (milliseconds)
     public static double POLLEN_PASS_MS = 90;         // time for a pollen to roll fully past the drop gate
@@ -83,8 +83,8 @@ public class Bravo extends LinearOpMode {
     // Flower gate
     public static double flowerClose = 0;
     public static double flowerOpen = 0.75;
-    public static double FLOWER_POLLEN_MS = 430;      // single drop: open time for a pollen
-    public static double FLOWER_NECTAR_MS = 550;      // single drop: open time for a nectar (also used if the list is empty)
+    public static double FLOWER_POLLEN_MS = 350;      // single drop: open time for a pollen
+    public static double FLOWER_NECTAR_MS = 400;      // single drop: open time for a nectar (also used if the list is empty)
 
     public static double unlockpos = 0.15;
 
