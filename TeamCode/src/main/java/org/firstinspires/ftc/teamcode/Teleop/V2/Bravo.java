@@ -65,7 +65,7 @@ public class Bravo extends LinearOpMode {
     // waits the full SPIN_UP_TIMEOUT_MS. After changing a speed in Dashboard, press B / A again.
     public static double NECTAR_VEL = 6000;
     public static double POLLEN_VEL = 6000;
-    public static double INTAKE_VEL = 100;
+    public static double INTAKE_VEL = 3000;
     public static double READY_TOL = 0.05;            // within 5% of target = "at speed"
     public static double SPIN_UP_TIMEOUT_MS = 2000;   // shoot anyway if the wheels never read "at speed"
 
