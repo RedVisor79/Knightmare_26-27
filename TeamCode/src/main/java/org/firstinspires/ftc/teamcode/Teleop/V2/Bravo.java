@@ -24,7 +24,7 @@ import java.util.List;
  * HOW A BALL MOVES, FROM INTAKE TO LAUNCH
  *   1. The intake pulls a ball into the slide chamber. The rails slope to the LEFT, so the ball
  *      rolls left until it rests against the drop gate, or against the ball already in front of it.
- *   2. The operator presses that ball's colour on gamepad 2. The ball list always matches the
+ *   2. The operator presses that ball's color on gamepad 2. The ball list always matches the
  *      chamber: slot 0 = the ball touching the drop gate, slot 3 = the back of the chamber.
  *   3. RT: the flywheels spin up, then the drop gate opens. Balls drop forward and down into
  *      the passive sorter, which sends nectar to the nectar flywheel and pollen to the pollen one.
