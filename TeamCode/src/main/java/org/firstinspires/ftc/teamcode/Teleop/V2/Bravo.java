@@ -315,7 +315,7 @@ public class Bravo extends LinearOpMode {
         double speed = 0;
         if (driver.left_trigger > 0.1) {
             speed = INTAKE_VEL;
-        } else if (driver.right_bumper) {
+        } else if (driver.left_bumper) {
             speed = -INTAKE_VEL;
         }
         if (speed != intakeSpeed) {   // only send a command to the hub when it changes
