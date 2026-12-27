@@ -74,11 +74,11 @@ public class Bravo extends LinearOpMode {
     public static double DROP_OPEN = -0.825;           // balls drop into the sorter. Swap the two if reversed.
 
     // Drop gate timing (milliseconds)
-    public static double POLLEN_PASS_MS = 90;         // time for a pollen to roll fully past the drop gate
-    public static double NECTAR_PASS_MS = 115;        // nectar is bigger, so it takes longer
-    public static double FROM_STOP_EXTRA_MS = 80;     // extra time when the ball starts from a stop at the gate
-    public static double POLLEN_PAIR_DELAY_MS = 350;  // gate stays shut this long between two pollen in a row
-    public static double NECTAR_PAIR_DELAY_MS = 450;  // ...and between two nectar in a row (heavier ball)
+    public static double POLLEN_PASS_MS = 390;         // time for a pollen to roll fully past the drop gate
+    public static double NECTAR_PASS_MS = 390;        // nectar is bigger, so it takes longer
+    public static double FROM_STOP_EXTRA_MS = 100;     // extra time when the ball starts from a stop at the gate
+    public static double POLLEN_PAIR_DELAY_MS = 1150;  // gate stays shut this long between two pollen in a row
+    public static double NECTAR_PAIR_DELAY_MS = 900;  // ...and between two nectar in a row (heavier ball)
 
     // Flower gate
     public static double flowerClose = 0;
